@@ -1,0 +1,20 @@
+{
+  "name": "opennoe",
+  "owner": {
+    "name": "OpenNöe"
+  },
+  "metadata": {
+    "description": "OpenNöe for Claude Code and Codex: the OpenNöe connector, session-start guidance and three skills.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "opennoe",
+      "source": "./plugins/opennoe",
+      "description": "Project memory that several AI apps share: connects Claude Code and Codex to OpenNöe (browser sign-in), tells your AI at session start how to use it, and adds the skills resume, handoff and doctor. Your AI saves project records without asking (auto-recording is on by default); tell it to turn that off for a project.",
+      "version": "0.2.0",
+      "category": "productivity",
+      "keywords": ["opennoe", "project-memory", "mcp"]
+    }
+  ]
+}

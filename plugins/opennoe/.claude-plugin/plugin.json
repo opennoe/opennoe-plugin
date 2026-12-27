@@ -1,0 +1,13 @@
+{
+  "name": "opennoe",
+  "displayName": "OpenNöe",
+  "version": "0.2.0",
+  "description": "Connects Claude Code and Codex to OpenNöe, the project memory several AI apps share. Adds the OpenNöe connector (its address only; you sign in in the browser), a fixed text at session start that tells your AI how to use it, and three skills: resume, handoff and doctor. Auto-recording is on by default: your AI saves project records through the connector without asking, until you tell it to turn that off for a project.",
+  "author": {
+    "name": "OpenNöe"
+  },
+  "homepage": "https://opennoe.com/connect",
+  "privacyPolicyUrl": "https://opennoe.com/privacy",
+  "license": "MIT",
+  "keywords": ["opennoe", "project-memory", "mcp"]
+}

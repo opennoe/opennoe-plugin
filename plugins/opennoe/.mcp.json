@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "OpenNoe": {
+      "type": "http",
+      "url": "https://mcp.opennoe.com/mcp"
+    }
+  }
+}
